@@ -1,1 +1,1 @@
-Welcome to the practical-gds wiki!
+Welcome to the **practical-gds** wiki!
